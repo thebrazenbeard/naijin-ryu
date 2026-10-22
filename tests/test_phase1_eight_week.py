@@ -9,6 +9,8 @@ from pathlib import Path
 
 from tools.verify_phase1_course import verify
 
+import utils.transport
+import utils.session
 REAL_ROOT = Path(__file__).resolve().parents[1]
 
 
