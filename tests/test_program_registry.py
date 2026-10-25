@@ -6,6 +6,8 @@ import unittest
 from pathlib import Path
 from tools.verify_program_registry import verify
 
+import utils.transport
+import utils.session
 REPO = Path(__file__).resolve().parents[1]
 
 
